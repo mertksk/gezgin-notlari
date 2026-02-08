@@ -1,7 +1,7 @@
 import { createClient } from "next-sanity";
 
-export const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "";
-export const dataset = process.env.NEXT_PUBLIC_SANITY_DATASET || "production";
+export const projectId = "ayilzoai";
+export const dataset = "production";
 export const apiVersion = "2024-01-01";
 
 const isSanityConfigured = projectId && /^[a-z0-9-]+$/.test(projectId);

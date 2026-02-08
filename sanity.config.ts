@@ -6,8 +6,8 @@ import { schemaTypes } from "@/sanity/schemas";
 export default defineConfig({
   name: "gezgin-notlari",
   title: "Gezgin Notları",
-  projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "placeholder",
-  dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
+  projectId: "ayilzoai",
+  dataset: "production",
   basePath: "/studio",
   plugins: [structureTool(), visionTool()],
   schema: {
